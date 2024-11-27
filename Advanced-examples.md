@@ -1,3 +1,32 @@
+## Read from piped stdin
+
+```
+command | docfd
+```
+
+No paths should be supplied as arguments in this case.
+If any paths are specified, then stdin is ignored.
+
+## Globbing
+
+```
+docfd --glob 'relative/path/glob' --glob '/absolute/path/glob'
+```
+
+Resolution of relative globs starts at current working directory.
+
+#### Scan for files then select with fzf
+
+```
+docfd [PATH]... ?
+```
+
+The `?` can be in any position in the path list.
+If any of the path is `?`, then file selection
+of the discovered files
+via `fzf`
+is invoked.
+
 ## Using list of paths from file
 
 ```
