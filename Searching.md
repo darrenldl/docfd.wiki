@@ -1,4 +1,4 @@
-## Search input
+## Search expression
 
 The search field takes a search expression as input. A search expression is
 one of:
