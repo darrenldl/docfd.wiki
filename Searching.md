@@ -1,3 +1,5 @@
+## Search input
+
 The search field takes a search expression as input. A search expression is
 one of:
 
@@ -50,3 +52,32 @@ Search is asynchronous, specifically:
 - Editing of search field is not blocked by search progress
 - Updating/clearing the search field cancels the current search
   and starts a new search immediately
+
+## Optional operator handling specifics
+
+For a phrase with optional operator, such as `?word0 word1 ...`,
+the first word is grouped implicitly,
+i.e. it is treated as `(?word0) word1 ...`.
+
+## Search phrase and search procedure
+
+Document content and user input in the search field are tokenized/segmented
+in the same way, based on:
+- Contiguous alphanumeric characters
+- Individual symbols
+- Individual UTF-8 characters
+- Spaces
+
+A search phrase is a list of said tokens.
+
+Search procedure is a DFS through the document index,
+where the search range for a word is fixed
+to a configured range surrounding the previous word (when applicable).
+
+A token in the index matches a token in the search phrase if they fall
+into one of the following cases:
+- They are a case-insensitive exact match
+- They are a case-insensitive substring match (token in search phrase being the substring)
+- They are within the configured case-insensitive edit distance threshold
+
+Search results are then ranked using a heuristic.
