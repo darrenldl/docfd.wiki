@@ -1,6 +1,6 @@
 Welcome to the Docfd wiki!
 
-### Getting started
+## Getting started
 
 The best place to get started is [Basic examples](Basic-examples), which cover many common use cases and useful tips of Docfd.
 
@@ -10,7 +10,7 @@ Docfd displays the key bindings on screen, but if you want to see all key bindin
 
 [UI](UiI) gives an overview of the UI elements, e.g. status indicators.
 
-### Technical details
+## Technical details
 
 This section is for when you need to know the exact behaviours or underlying design details of Docfd.
 
