@@ -1,1 +1,22 @@
-Welcome to the docfd wiki!
+Welcome to the Docfd wiki!
+
+### Getting started
+
+The best place to get started is [Basic examples](Basic-examples), which cover many common use cases and useful tips of Docfd.
+
+See [Advanced examples](Advanced-examples) for more niche use cases.
+
+Docfd displays the key bindings on screen, but if you want to see all key bindings in a single document, see [Key bindings](Key-bindings).
+
+[UI](UiI) gives an overview of the UI elements, e.g. status indicators.
+
+### Technical details
+
+This section is for when you need to know the exact behaviours or underlying design details of Docfd.
+
+- [Searching](Searching)
+    - Search expression syntax and underlying search procedure
+- [Text editor integration](Text-editor-integration)
+- [PDF viewer integration](PDF-viewer-integration)
+- [File collection rules](File-collection-rules)
+- [File globbing](File-globbing)
