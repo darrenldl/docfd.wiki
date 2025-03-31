@@ -2,7 +2,7 @@ Welcome to the Docfd wiki!
 
 ## Getting started
 
-The best place to get started is [Basic examples](Basic-examples), which cover many common use cases and useful tips of Docfd.
+The best place to get started is [Basic examples](Basic-examples), which covers the most common use cases and useful tips of Docfd.
 
 See [Advanced examples](Advanced-examples) for more niche use cases.
 
