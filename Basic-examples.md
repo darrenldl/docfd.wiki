@@ -1,21 +1,26 @@
 ## Restrict file extensions
 
-Only search for markdown files
+The set of files for multiline search mode and single line search mode are separate
+
+For example,
+the following restricts multiline search mode files to just markdown files.
+But since we have not reset the single line mode files, if there are any, say, csv files present,
+they would also be captured:
 
 ```
 $ docfd --exts md
 ```
 
-Only search for csv, but use single line search mode so Docfd only searches within a line for a given search phrase
+To really restrict to just markdown files, do:
 
 ```
-$ docfd --single-line-exts csv
+$ docfd --exts md --single-line-exts ""
 ```
 
 ## Include additional file extensions
 
 ```
-$ docfd --add-exts md
+$ docfd --add-exts sql --single-line-add-exts debug-log
 ```
 
 ## Filter based on file path with builtin regex
@@ -25,6 +30,9 @@ Press `fr` to enter Filter regex mode
 ## Filter with fzf
 
 Press `ff` to pipe currently listed documents to fzf for selection.
+
+Docfd launches fzf with multi-select enabled, where you can press `Tab` or `Shift`+`Tab`
+to select multiple items before pressing `Enter`.
 
 Exiting fzf with `Ctrl`+`C`, etc, cancels the operation and sends you back to the main UI.
 
