@@ -25,11 +25,11 @@ $ docfd --add-exts sql --single-line-add-exts debug-log
 
 ## Filter based on file path with builtin regex
 
-Press `fr` to enter Filter regex mode
+Type `fr` to enter Filter regex mode
 
 ## Filter with fzf
 
-Press `ff` to pipe currently listed documents to fzf for selection.
+Type `ff` to pipe currently listed documents to fzf for selection.
 
 Docfd launches fzf with multi-select enabled, where you can press `Tab` or `Shift`+`Tab`
 to select multiple items before pressing `Enter`.
