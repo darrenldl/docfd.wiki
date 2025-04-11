@@ -45,7 +45,7 @@ Resolution of relative globs starts at current working directory.
 ## Scan for files then select with fzf
 
 ```
-docfd [PATH]... ?
+$ docfd [PATH]... ?
 ```
 
 The `?` can be in any position in the path list.
@@ -57,7 +57,7 @@ is invoked.
 ## Read from piped stdin
 
 ```
-command | docfd
+$ command | docfd
 ```
 
 No paths should be supplied as arguments in this case.
@@ -79,7 +79,7 @@ Exiting fzf with `Ctrl`+`C`, etc, cancels the operation and sends you back to th
 ## Using list of paths from file
 
 ```
-docfd [PATH]... --paths-from paths.txt
+$ docfd [PATH]... --paths-from paths.txt
 ```
 
 The final list of paths used is then the concatenation
