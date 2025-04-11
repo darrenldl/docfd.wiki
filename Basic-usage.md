@@ -1,3 +1,17 @@
+## Preamble
+
+Docfd is designed around step-by-step narrowing of the set of documents in a series of small operations, instead of
+relying on a large complex query language.
+If you need to aggregate the list of documents and search results, you should anticipate the need to do this outside of Docfd,
+which is facilitated by Docfd's clipboard integration.
+
+The step-by-step design overall gives Docfd more flexibility in some aspects, but may require you to rethink your search strategy.
+For instance, to search for documents that contain both "movie ticket" and "2025 april", you will need to:
+
+- First search "movie ticket"
+- Drop irrelevant documents via `dL` (drop unlisted)
+- Then search "2025 april"
+
 ## Restrict file extensions
 
 The set of files for multiline search mode and single line search mode are separate.
