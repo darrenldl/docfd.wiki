@@ -40,6 +40,29 @@ $ docfd --glob '**.md\c'
 
 See [File collection rules](File-collection-rules) for details on how the combination of file collection related command line arguments affect overall behavior.
 
+Resolution of relative globs starts at current working directory.
+
+## Scan for files then select with fzf
+
+```
+docfd [PATH]... ?
+```
+
+The `?` can be in any position in the path list.
+If any of the path is `?`, then file selection
+of the discovered files
+via `fzf`
+is invoked.
+
+## Read from piped stdin
+
+```
+command | docfd
+```
+
+No paths should be supplied as arguments in this case.
+If any paths are specified, then stdin is ignored.
+
 ## Filter based on file path with builtin regex
 
 Type `fr` to enter Filter regex mode
@@ -52,6 +75,16 @@ Docfd launches fzf with multi-select enabled, where you can press `Tab` or `Shif
 to select multiple items before pressing `Enter`.
 
 Exiting fzf with `Ctrl`+`C`, etc, cancels the operation and sends you back to the main UI.
+
+## Using list of paths from file
+
+```
+docfd [PATH]... --paths-from paths.txt
+```
+
+The final list of paths used is then the concatenation
+of `PATH`s and paths listed in `paths.txt`, which
+has one path per line.
 
 ## Redo/undo command
 
