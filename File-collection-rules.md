@@ -10,9 +10,9 @@
           `--single-line-glob` are specified
     - Paths specified in `FILE` from `--paths-from FILE`
 
-- Second set of files is collected based on `--glob`
+- Second set of files is collected based on `--single-line-glob`
 
-- Third set of files is collected based on `--single-line-glob`
+- Third set of files is collected based on `--glob`
 
 - Directories captured by globs are not recursively scanned, i.e.
   files must be directly picked up by glob to be considered for
