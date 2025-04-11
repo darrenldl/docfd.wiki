@@ -1,9 +1,9 @@
 ## Restrict file extensions
 
-The set of files for multiline search mode and single line search mode are separate
+The set of files for multiline search mode and single line search mode are separate.
 
 For example,
-the following restricts multiline search mode files to just markdown files.
+the following restricts multiline search mode files to just markdown files in the current directory.
 But since we have not reset the single line mode files, if there are any, say, csv files present,
 they would also be captured:
 
@@ -22,6 +22,23 @@ $ docfd --exts md --single-line-exts ""
 ```
 $ docfd --add-exts sql --single-line-add-exts debug-log
 ```
+
+## Globbing
+
+Alternatively, since using `--glob` prevents Docfd from defaulting to scanning `.`,
+we can do the following to recursively grab all markdown files without considering `--exts` and `--single-line-exts`:
+
+```
+$ docfd --glob '**.md'
+```
+
+or add `\c` anywhere in the string for case-insensitive match just in case of inconsistent casing of file extension, e.g. Md, MD.
+
+```
+$ docfd --glob '**.md\c'
+```
+
+See [File collection rules](File-collection-rules) for details on how the combination of file collection related command line arguments affect overall behavior.
 
 ## Filter based on file path with builtin regex
 
