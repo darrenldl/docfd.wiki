@@ -4,7 +4,7 @@ Welcome to the Docfd wiki!
 
 The best place to get started is [Basic examples](Basic-examples), which covers the most common use cases and useful tips of Docfd.
 
-See [Advanced examples](Advanced-examples) for using Docfd in document management workflows, e.g. categorization, and other more niche use cases.
+See [Advanced examples](Advanced-examples) for using Docfd in document management workflows and other more niche use cases.
 
 Docfd displays the key bindings on screen, but if you want to see all key bindings in a single document, see [Key bindings](Key-bindings).
 
