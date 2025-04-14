@@ -12,6 +12,10 @@ collection specific cache:
 docfd --cache-dir /large/collection/.cache --cache-soft-limit 20000 /large/collection
 ```
 
+## Search scope narrowing
+
+TODO
+
 ## Editing/viewing command history
 
 Undoing and redoing suffices for simple adjustment of last one or two steps of your search, but sometimes it is handy
