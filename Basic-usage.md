@@ -1,8 +1,8 @@
 ## Preamble
 
 Docfd is designed around step-by-step narrowing of the set of documents in a series of small operations, instead of
-relying on a large complex query language.
-If you need to aggregate the list of documents and search results, you should anticipate the need to do this outside of Docfd,
+relying on a large complex query language. (This is mostly for my own sanity during design and implementation, as neither approach is strictly more expressive.)
+This does mean, however, aggregation of search results is generally not accounted for in Docfd's design. If you need to aggregate the list of documents and search results, you should anticipate the need to do this outside of Docfd,
 which is facilitated by Docfd's clipboard integration.
 
 The step-by-step design overall gives Docfd more flexibility in some aspects, but may require you to rethink your search strategy.
