@@ -3,7 +3,9 @@
 Docfd is designed around step-by-step narrowing of the set of documents in a series of small operations, instead of
 relying on a large complex query language. (This is mostly for my own sanity during design and implementation, as neither approach is strictly more expressive.)
 
-This does mean, however, aggregation of search results is generally not accounted for in Docfd's design. If you need to aggregate the list of documents and search results, you should anticipate the need to do this outside of Docfd,
+This does mean, however, aggregation of search results is generally not accounted for in Docfd's design.
+You can do `|` (OR) operation in search phrase, but you can't join two sets of documents from two different sequence of operations.
+If you need to aggregate the list of documents and search results, you should anticipate the need to do this outside of Docfd,
 which is facilitated by Docfd's clipboard integration.
 
 The step-by-step design overall gives Docfd more flexibility in some aspects, but may require you to rethink your search strategy.
@@ -12,6 +14,10 @@ For instance, to search for documents that contain both "movie ticket" and "2025
 - First search "movie ticket"
 - Drop irrelevant documents via `dL` (drop unlisted)
 - Then search "2025 april"
+
+In short, Docfd can be great if you want to drill down to the set of documents of interest,
+but it's not designed to be a one-stop solution.
+If you really want a comprehensive solution with workspace, bookmarks, etc, other existing well-established projects would be better suited to your needs.
 
 ## Restrict file extensions
 
