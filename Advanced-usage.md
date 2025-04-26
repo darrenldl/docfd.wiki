@@ -14,7 +14,30 @@ docfd --cache-dir /large/collection/.cache --cache-soft-limit 20000 /large/colle
 
 ## Search scope narrowing
 
-TODO
+Docfd allows you to restrict the next search to a range surrounding the current search results by typing `nN` where `N` is the "level" to narrow to and ranges from `0` to `9`. `N=0` means resetting the search scope to cover the full document,
+other values of `N` means narrowing the search scope to:
+
+```
+N * tokens_per_search_scope_level
+```
+
+tokens around the existing search results.
+You can adjust the multiplier via `--tokens-per-search-scope-level`.
+
+Except for `N=0`, search scope narrowing is applied on top of the existing restrictions.
+For example, suppose we do the following steps:
+
+- search "example"
+- type `n1`
+- search "hello world"
+- type `n1`
+- search "document"
+- type `n0`
+- search "file"
+
+The third search ("document") is then restricted to a range close to at least one search result of "example" and at least one search result of "hello world".
+
+The forth search ("file") is no longer restricted to any range as `n0` resets the search scopes of all documents.
 
 ## Editing/viewing command history
 
