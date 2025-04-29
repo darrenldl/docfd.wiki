@@ -68,7 +68,9 @@ drop unlisted
 #
 # Possible commands:
 # - search: search phrase
+# - clear search
 # - filter: file.*pattern
+# - clear filter
 # - narrow level: 1
 # - mark: /path/to/document
 # - unmark: /path/to/document
