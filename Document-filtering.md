@@ -10,8 +10,9 @@ A query expression is one of:
 - `ext:txt`
 - `dir:abcd/efg` (WIP)
 - `content:hello`, `content:"hello world"` (might skip)
-- `expression OR expression` or `expression || expression`
-- `expression AND expression`
+- `expression OR expression` or `expression || expression` (`OR` is case-insensitive)
+- `expression AND expression` or `expression && expression` (`AND` is case-insensitive)
+- `NOT expression` or `! expression` (`NOT` is case-insensitive)
 - `(expression)`
 
 All arguments after the colon may be quoted via either single quotation marks (`'`) or double quotation mark (`"`).
