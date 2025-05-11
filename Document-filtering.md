@@ -12,7 +12,7 @@ A query expression is one of:
 - `content:hello`, `content:"hello world"` (might skip)
 - `expression OR expression` or `expression || expression` (`OR` is case-insensitive)
 - `expression AND expression` or `expression && expression` (`AND` is case-insensitive)
-- `NOT expression` or `! expression` (`NOT` is case-insensitive)
+- `NOT expression` or `!expression` (`NOT` is case-insensitive)
 - `(expression)`
 
 All arguments after the colon may be quoted via either single quotation marks (`'`) or double quotation mark (`"`).
