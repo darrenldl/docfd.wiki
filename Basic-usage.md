@@ -1,8 +1,9 @@
 ## Preamble
 
 Docfd is designed around drilling down to the set of documents of interest,
-but it's not designed to be a one-stop solution.
-If you really want a comprehensive solution with workspace, bookmarks, etc, other existing well-established projects would be better suited to your needs.
+and not designed to be a one-stop solution.
+
+If you want a comprehensive solution with workspace, bookmarks, tags, etc, other existing well-established projects would be better suited to your needs.
 
 ## Restrict file extensions
 
