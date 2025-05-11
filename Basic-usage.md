@@ -1,10 +1,3 @@
-## Preamble
-
-Docfd is designed around drilling down to the set of documents of interest,
-and not designed to be a one-stop solution.
-
-If you want a comprehensive solution with workspace, bookmarks, tags, etc, other existing well-established projects would be better suited to your needs.
-
 ## Restrict file extensions
 
 The set of files for multiline search mode and single line search mode are separate.
