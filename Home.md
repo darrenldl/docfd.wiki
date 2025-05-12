@@ -16,6 +16,8 @@ This section is for when you need to know the exact behaviours or underlying des
 
 - [Searching](Searching)
     - Search expression syntax and underlying search procedure
+- [Document filtering](Document-filtering)
+    - Syntax of the query expression used for filtering
 - [Text editor integration](Text-editor-integration)
 - [PDF viewer integration](PDF-viewer-integration)
 - [File collection rules](File-collection-rules)
