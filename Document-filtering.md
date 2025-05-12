@@ -1,6 +1,6 @@
 ## Query language
 
-Document filter field accepts a query language, which is designed around narrowing the set of documents listed,
+Document filter field accepts the Docfd query language, which is designed around narrowing the set of documents listed,
 but does not impact the fine-grained search results otherwise.
 
 An expression in the query language is one of:
