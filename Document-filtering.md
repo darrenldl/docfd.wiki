@@ -10,7 +10,7 @@ A query expression is one of:
 - `path-glob:/**/*.md`
 - `ext:txt`
 - `dir:abcd/efg` (WIP)
-- `content:search_exp` (WIP)
+- `content:search_exp`
     - `search_exp` is the same search expression supported by content search field,
       but only determines whether the document is listed and does not impact the search results listed
 - `expression OR expression` (`OR` is case-insensitive)
