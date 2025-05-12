@@ -5,11 +5,14 @@ but does not impact the fine-grained search results otherwise.
 
 A query expression is one of:
 - `path-date:>2025-05-01` (WIP)
-- `path-fuzzy:search_exp`, e.g. `path-fuzzy:"meeting notes 2025"`, `path-fuzzy:changelog` (`search_exp` is the same search expression supported by content search field)
+- `path-fuzzy:search_exp`, e.g. `path-fuzzy:"meeting notes 2025"`, `path-fuzzy:changelog`
+    - `search_exp` is the same search expression supported by content search field
 - `path-glob:/**/*.md`
 - `ext:txt`
 - `dir:abcd/efg` (WIP)
-- `content:hello`, `content:"hello world"` (might skip)
+- `content:search_exp` (WIP)
+    - `search_exp` is the same search expression supported by content search field,
+      but only determines whether the document is listed and does not impact the search results listed
 - `expression OR expression` (`OR` is case-insensitive)
 - `expression AND expression` (`AND` is case-insensitive)
 - `NOT expression` (`NOT` is case-insensitive)
