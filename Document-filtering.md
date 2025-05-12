@@ -1,9 +1,9 @@
-## Query expression
+## Query language
 
-Document filter field accepts a query expression, which is designed around narrowing the set of documents listed,
+Document filter field accepts a query language, which is designed around narrowing the set of documents listed,
 but does not impact the fine-grained search results otherwise.
 
-A query expression is one of:
+An expression in the query language is one of:
 - `path-date:>2025-05-01` (WIP)
 - `path-fuzzy:search_exp`, e.g. `path-fuzzy:"meeting notes 2025"`, `path-fuzzy:changelog`
     - `search_exp` is the same search expression supported by content search field
