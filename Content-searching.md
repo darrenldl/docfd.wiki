@@ -1,7 +1,8 @@
-## Search expression
+## Search language
 
-The search field takes a search expression as input. A search expression is
-one of:
+The search field accepts the Docfd search language as input.
+
+An expression in the search language is one of:
 
 - Search phrase
 - `?expression` (optional)
