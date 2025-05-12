@@ -5,7 +5,7 @@ but does not impact the fine-grained search results otherwise.
 
 A query expression is one of:
 - `path-date:>2025-05-01` (WIP)
-- `path-fuzzy:search_phrase`, e.g. `path-fuzzy:"meeting notes 2025"`, `path-fuzzy:changelog`
+- `path-fuzzy:search_exp`, e.g. `path-fuzzy:"meeting notes 2025"`, `path-fuzzy:changelog` (`search_exp` is the same search expression supported by content search field)
 - `path-glob:/**/*.md`
 - `ext:txt`
 - `dir:abcd/efg` (WIP)
