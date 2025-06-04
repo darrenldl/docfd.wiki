@@ -15,9 +15,9 @@ Docfd displays the key bindings on screen, but if you want to see all key bindin
 This section is for when you need to know the exact behaviours or underlying design details of Docfd.
 
 - [Content searching](Content-searching)
-    - Search expression syntax and underlying search procedure
+    - Search language syntax and underlying search procedure
 - [Document filtering](Document-filtering)
-    - Syntax of the query expression used for filtering
+    - Filter language syntax
 - [Text editor integration](Text-editor-integration)
 - [PDF viewer integration](PDF-viewer-integration)
 - [File collection rules](File-collection-rules)
