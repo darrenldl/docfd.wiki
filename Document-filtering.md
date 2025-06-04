@@ -1,9 +1,9 @@
-## Query language
+## Filter language
 
-Document filter field accepts the Docfd query language, which is designed around narrowing the set of documents listed,
+The filter language is designed around narrowing the set of documents listed,
 but does not impact the fine-grained search results otherwise.
 
-An expression in the query language is one of:
+An expression in the filter language is one of:
 - `path-date:"op date"`, e.g. `path-date:>2025-01-01`, `path-date:">= 2025-01-10"`
     - `op` is one of `=`, `>=`, `<=`, `>`, `<`
     - `date` is ISO8601 date, i.e. `yyyy-mm-dd`
