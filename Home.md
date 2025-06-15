@@ -6,7 +6,7 @@ The best place to get started is [Basic usage](Basic-usage), which covers the mo
 
 See [Advanced usage](Advanced-usage) for using Docfd in document management workflows and other more niche use cases.
 
-Docfd displays the key bindings on screen, but if you want to see all key bindings in a single document, see [Key bindings](Key-bindings).
+Docfd displays the most crucial key bindings on screen, but if you want to see all key bindings in a single document, see [Key bindings](Key-bindings).
 
 [UI](UI) gives an overview of the UI elements, e.g. status indicators.
 
