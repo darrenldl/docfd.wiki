@@ -4,6 +4,9 @@ The filter language is designed around narrowing the set of documents listed,
 but does not impact the fine-grained search results otherwise.
 
 An expression in the filter language is one of:
+- `"search_exp"`, `'search_exp'` or `content:search_exp`
+    - `search_exp` is the same search expression supported by content search field,
+      but only determines whether the document is listed and does not impact the search results listed
 - `path-date:"op date"`, e.g. `path-date:>2025-01-01`, `path-date:">= 2025-01-10"`
     - `op` is one of `=`, `>=`, `<=`, `>`, `<`
     - `date` is ISO8601 date, i.e. `yyyy-mm-dd`
@@ -11,10 +14,6 @@ An expression in the filter language is one of:
     - `search_exp` is the same search expression supported by content search field
 - `path-glob:/**/*.md`
 - `ext:txt`
-- `dir:abcd/efg` (WIP - maybe skip)
-- `content:search_exp`
-    - `search_exp` is the same search expression supported by content search field,
-      but only determines whether the document is listed and does not impact the search results listed
 - `expression OR expression` (`OR` is case-insensitive)
 - `expression AND expression` (`AND` is case-insensitive)
 - `NOT expression` (`NOT` is case-insensitive)
