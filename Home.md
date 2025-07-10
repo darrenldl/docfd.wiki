@@ -1,5 +1,8 @@
 Welcome to the Docfd wiki!
 
+## Wiki is WIP
+Docfd 12.0.0-alpha.* cumulatively introduced a lot of new changes, this wiki is in the process of being overhauled.
+
 ## Getting started
 
 The best place to get started is [Basic usage](Basic-usage), which covers the most common use cases and useful tips of Docfd.
