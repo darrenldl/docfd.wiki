@@ -3,7 +3,7 @@ Here we discuss the design of Docfd from several aspects relevant to determining
 ### Docfd is not all-encompassing
 
 Docfd does not try to be a full blown document management system such as Paperless-ngx.
-While there may be significant overlaps in terms of the search functionality, Docfd will fall short for almost any other kind of features, such as storage, tagging, web interface, OCR, email ingestion.
+While there may be significant overlaps in terms of the search functionality, Docfd will fall short for almost any other kind of features, such as storage management, tagging, web interface, OCR, email ingestion.
 
 ### If your notes are consistently very short, and you only want to do simple search, there are better options
 
