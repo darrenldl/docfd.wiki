@@ -11,6 +11,8 @@ If you follow note taking methodologies such as Zettelkasten, where each note co
 
 ### Docfd does not "stream" its search results
 
-One user feedback received was that it felt slow when nothing was happening as Docfd is still conducting the search, while fzf felt faster as results are immediately popping into the screen.
+One user feedback received was that searching felt slow when Docfd is still conducting the search as UI is not updated result by result. By comparison, fzf felt faster as results start to immediately pop into the screen.
 
-It is fundamentally more difficult to implement this nicely in Docfd, as Docfd operates with snapshots in mind (e.g. allowing you to undo/redo commands), while fzf does not. So while possible, it is unclear if the effort is worthwhile with the additional system complexity in mind.
+It is fundamentally more difficult to implement this streaming behavior nicely in Docfd, as Docfd operates with snapshots in mind (e.g. allowing you to undo/redo commands), while fzf does not. More specifically, it is much easier to wait for all search results to be ready, and finalize as a snapshot before presenting onto Docfd UI.
+
+So while possible to implement in Docfd, it is unclear if the effort is worthwhile with the additional system complexity in mind.
