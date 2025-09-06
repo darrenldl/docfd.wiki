@@ -22,7 +22,7 @@ As such, some performance related engineering choices typical for a proper searc
 are difficult to accommodate as they require longer startup and significantly more memory usage.
 
 Other shortcomings are due to limited time and limited return on efforts - if one is to push Docfd so much to reach the feature parity
-and performance of a proper search engine, then might as well just use an existing search engine to begin with.
+and performance of a proper search engine, then one might as well just use an existing search engine to begin with.
 
 ## If your notes are consistently very short, and you only want to do simple search, there are better options
 
