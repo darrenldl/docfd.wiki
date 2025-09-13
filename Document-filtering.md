@@ -38,11 +38,16 @@ This allows for the results of filtering to be updated in the UI as one types ev
 
 ## Date extraction from document path
 
-Date extraction uses the following regex
-
-```
-(?:^|.*[^\\d])(\\d{4})[^\\d]([01]\\d)[^\\d]([0-3]\\d)(?:$|[^\\d])
-```
+Docfd recognizes the following patterns from a document path:
+- `yyyy-mm-dd`
+    - where`-` is a mandatory separator that is not a digit
+- `yyyymmdd`
+- `yyyy-mmm-dd`, `dd-mmm-yyyy`
+    - where `-` is an optional separator that is neither a digit nor a letter
+    - and `mmm` is an abbreviated month name (case-insensitive), e.g. `jan`, `Mar`, `SEP`
+- `yyyy-mmmm-dd`, `dd-mmmm-yyyy`
+    - where `-` is an optional separator that is neither a digit nor a letter
+    - and `mmmm` is a full month name (case-insensitive), e.g. `january`, `March`, `SEPTEMBER`
 
 which recognises the rightmost sequence of `yyyy` `mm` `dd` separated by any non-digit character.
 
@@ -50,6 +55,8 @@ Examples:
 
 | Document path | Date extracted from path |
 | --- | --- |
-| `/home/user/2025-01-16.md` | `2025-01-02` |
+| `/home/user/2025-01-16.md` | `2025-01-16` |
+| `/home/user/2025 Jan 16.md` | `2025-01-16` |
+| `/home/user/16 Jan 2025.md` | `2025-01-16` |
 | `/home/user/2025/01/02/test.txt` | `2025-01-02` |
 | `/home/user/2025/01/02/2025-04-10.txt` | `2025-04-10` |
