@@ -63,18 +63,9 @@ $ command | docfd
 No paths should be supplied as arguments in this case.
 If any paths are specified, then stdin is ignored.
 
-## Filter based on file path with builtin regex
+## Filtering files
 
-Type `fr` to enter Filter regex mode
-
-## Filter with fzf
-
-Type `ff` to pipe currently listed documents to fzf for selection.
-
-Docfd launches fzf with multi-select enabled, where you can press `Tab` or `Shift`+`Tab`
-to select multiple items before pressing `Enter`.
-
-Exiting fzf with `Ctrl`+`C`, etc, cancels the operation and sends you back to the main UI.
+TODO
 
 ## Using list of paths from file
 
