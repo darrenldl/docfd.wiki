@@ -14,7 +14,7 @@ Here are some of the fundamental features which I think are crucial to a proper 
 - You cannot add a new type of ranking
 - Docfd lacks support for languages other than English
 - Docfd does not scale very well to very large quantity of documents
-    - Search should still be serviceable when you reach a few thousand documents, but it will be noticeably more sluggish
+    - Search should still be serviceable when you reach beyond, say, 10k documents, but it will be noticeably more sluggish
 
 Some of these shortcomings are fundamental to the goals of Docfd. For instance,
 Docfd is primarily a standalone desktop TUI tool with quick startup and should not impact other desktop applications.
