@@ -82,3 +82,7 @@ into one of the following cases:
 - They are within the configured case-insensitive edit distance threshold
 
 Search results are then ranked using a heuristic.
+
+## Why is there no & operator?
+
+TODO
