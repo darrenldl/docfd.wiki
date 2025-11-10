@@ -90,7 +90,8 @@ This one comes more from author's personal preference than implementation diffic
 ### Explanation
 
 There are a lot of similar software that provide a `&` operator in the primary search/filter field, so it seems natural for Docfd to carry it in the search language as well.
-However, there is a mismatch in where a search result sits in the hierarchy of data between Docfd and other programs.
+However, there is a mismatch in where a search result sits in the hierarchy of data between Docfd and other programs, which
+means the design in Docfd demands different considerations.
 
 For programs that carry `&` operator or something comparable,
 the search result is often limited at the container boundary level, e.g. document, section.
