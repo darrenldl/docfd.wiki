@@ -98,16 +98,24 @@ For instance, searching `a & b` in a document management system will give you do
 At this level, a conjunction makes sense as a filter/membership test.
 It is obvious that when document satisfies `a & b`.
 
-And indeed, the filter language of Docfd supports this, e.g. `"a" and "b"` or `content:"a" and content:"b"` to distill down to the set of documents
+And indeed, the filter language of Docfd supports this, e.g. one may use `"a" and "b"` or `content:"a" and content:"b"` to distill down to the set of documents
 with both "a" and "b" in the content.
 
-In Docfd, however, a search result is not just "the relevant document", it's a selection in document content that may cross arbitrary boundary.
+In Docfd, however, a search result is not just "the relevant document", it's a selection in document content that may cross arbitrary boundaries.
 
 As a search phrase, e.g. "hello world", already implies proximity search in Docfd, it does not make sense to assign the same meaning to `&`.
-Now, suppose we assign `&` to mean "less nearby", e.g. "hello world & good morning" assign a separate distance between "hello world" and "good morning", what defines a search result then?
+Now, suppose we assign `&` to mean "less nearby", e.g. `hello world & good morning` assigns an independent search distance between "hello world" and "good morning", what defines a search result then?
 If we have "hello world" at start of a long paragraph, and "good morning" at the end of it, do we record the entire paragraph as a search result?
 What about when the matches span across multiple paragraphs, do we record all of them?
 Even if we skip the inner text of the paragraphs,
-this still pose a scalability or generalisation problem of how to extend the rendering algorithm for arbitrarily long `&` chain.
+this still pose a scalability/generalisation problem of how to extend the rendering algorithm for an arbitrarily long `&` chain.
+
+
+If we instead show a joined list of matches for `a` and `b`, then we run into a different issue - none of the search results
+actually satisfies `a & b`. "hello world", for instance, does not satisfy `hello world & good morning`.
+Or if it does, then we are drawing an equivalence between `a | b` and `a & b`, which would immediately beg
+the question of why introduce `&` at all.
+
+Filter language on the other hand lives only at the level of documents, and thus there is no issue with the inclusion of `and` operator there.
 
 ### Experimented implementations
