@@ -116,6 +116,6 @@ actually satisfies `a & b`. "hello world", for instance, does not satisfy `hello
 Or if it does, then we are drawing an equivalence between `a | b` and `a & b`, which would immediately beg
 the question of why introduce `&` at all.
 
-Filter language on the other hand lives only at the level of documents, and thus there is no issue with the inclusion of `and` operator there.
+Filter language on the other hand lives only at the level of documents, and thus there is no issue with the inclusion of `AND` operator there.
 
 ### Experimented implementations
