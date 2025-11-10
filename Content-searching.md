@@ -85,4 +85,29 @@ Search results are then ranked using a heuristic.
 
 ## Why is there no & operator?
 
-TODO
+This one comes more from author's personal preference than implementation difficulty.
+
+### Explanation
+
+There are a lot of similar software that provide a `&` operator in the primary search/filter field, so it seems natural for Docfd to carry it in the search language as well.
+However, there is a mismatch in where a search result sits in the hierarchy of data between Docfd and other programs.
+
+For programs that carry `&` operator or something comparable,
+the search result is often limited at the container boundary level, e.g. document, section.
+For instance, searching `a & b` in a document management system will give you documents that contain both "a" and "b".
+At this level, a conjunction makes sense as a filter/membership test.
+It is obvious that when document satisfies `a & b`.
+
+And indeed, the filter language of Docfd supports this, e.g. `"a" and "b"` or `content:"a" and content:"b"` to distill down to the set of documents
+with both "a" and "b" in the content.
+
+In Docfd, however, a search result is not just "the relevant document", it's a selection in document content that may cross arbitrary boundary.
+
+As a search phrase, e.g. "hello world", already implies proximity search in Docfd, it does not make sense to assign the same meaning to `&`.
+Now, suppose we assign `&` to mean "less nearby", e.g. "hello world & good morning" assign a separate distance between "hello world" and "good morning", what defines a search result then?
+If we have "hello world" at start of a long paragraph, and "good morning" at the end of it, do we record the entire paragraph as a search result?
+What about when the matches span across multiple paragraphs, do we record all of them?
+Even if we skip the inner text of the paragraphs,
+this still pose a scalability or generalisation problem of how to extend the rendering algorithm for arbitrarily long `&` chain.
+
+### Experimented implementations
