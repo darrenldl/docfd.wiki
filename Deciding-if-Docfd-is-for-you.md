@@ -24,7 +24,7 @@ are difficult to accommodate as they require longer startup and significantly mo
 Other shortcomings are due to limited time and limited return on efforts - if one is to push Docfd so much to reach the feature parity
 and performance of a proper search engine, then one might as well just use an existing search engine to begin with.
 
-## If your notes are consistently very short, and you only want to do simple search, there are better options
+## If your notes are consistently very short, and you only want to do simple searches, then there are better options
 
 If you follow note taking methodologies such as Zettelkasten, where each note consists of very few lines, then using a combination of grep and file preview tool can yield a much faster search experience by skipping out on indexing and consideration of word proximity.
 
